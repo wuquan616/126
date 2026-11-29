@@ -12,11 +12,11 @@ export default function Footer() {
           <div className="mb-4 md:mb-0">
             <div className="flex items-center space-x-2 mb-2">
               <div className="h-8 w-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">科</span>
+                <span className="text-white font-bold text-xl">闲</span>
               </div>
               <span className="text-xl font-bold text-gray-900">杭州闲置圈</span>
             </div>
-            <p className="text-gray-600 text-sm">科学学习社区，融合Ai智能。</p>
+            <p className="text-gray-600 text-sm">杭州闲置交流社区，融合Ai智能。</p>
           </div>
           
           <div className="flex space-x-4 mb-4 md:mb-0">
