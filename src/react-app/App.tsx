@@ -156,7 +156,7 @@ function AppContent() {
             
             <Link to="/ask-question" className="flex items-center gap-1.5 px-3 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all active:scale-95 shadow-lg shadow-blue-100">
               <PlusSquare className="h-4 w-4" />
-              <span className="hidden sm:inline text-xs font-black uppercase">提问</span>
+              <span className="hidden sm:inline text-xs font-black uppercase">发闲置</span>
             </Link>
 
             <div className="h-8 w-[1px] bg-gray-200 mx-1 hidden sm:block"></div>
