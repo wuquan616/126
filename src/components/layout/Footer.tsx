@@ -40,7 +40,7 @@ export default function Footer() {
               href="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-blue-600 text-sm transition-colors"
+              className="text-red-600 hover:text-blue-600 text-sm transition-colors"
             >
               网站二维码
             </a>
