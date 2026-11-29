@@ -1,5 +1,5 @@
 /**
- * 科学学习圈 - 精简版 Mock 数据
+ * 杭州闲置圈 - 精简版 Mock 数据
  * 已切换至 Supabase 数据库，此文件仅作为备用结构
  */
 
@@ -9,7 +9,7 @@ export const users = [
     id: 'u_1',
     displayName: '科学官方',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=admin',
-    bio: '欢迎来到科学学习圈！'
+    bio: '欢迎来到杭州闲置圈！'
   }
 ];
 
