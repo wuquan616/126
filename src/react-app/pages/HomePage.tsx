@@ -163,12 +163,12 @@ return (
             </div>
 
 {question.comments > 0 && (
-                <div className="flex items-center gap-1.5 group/stat">
-                  <div className="p-1 md:p-1.5 rounded-lg bg-emerald-50 group-hover/stat:bg-emerald-100 transition-colors">
-                    <MessageSquare size={12} className="text-emerald-500 group-hover/stat:scale-110 transition-transform" />
-                  </div>
-                  <span className="text-xs md:text-sm font-black text-stone-700">{question.comments}</span>
+              <div className="flex items-center gap-1.5 group/stat">
+                <div className="p-1 md:p-1.5 rounded-lg bg-emerald-50 group-hover/stat:bg-emerald-100 transition-colors">
+                  <MessageSquare size={12} className="text-emerald-500 group-hover/stat:scale-110 transition-transform" />
                 </div>
+                <span className="text-xs md:text-sm font-black text-stone-700">{question.comments}</span>
+              </div>
             )}
           </div>
 
@@ -189,7 +189,7 @@ const [imageLoaded, setImageLoaded] = useState(false);
 const stats = novel.stats || {};
 const profile = novel.real_profile || {};
 const userAvatar = AVATAR_OPTIONS.find(a => a.id === profile.avatar_id)?.url ||
-`https://api.dicebear.com/7.x/avataaars/svg?seed=${novel.user_id}&size=64`;
+https://api.dicebear.com/7.x/avataaars/svg?seed=${novel.user_id}&size=64;
 
 return (
     <div className="relative group overflow-hidden animate-fade-in-up" style={{ animationDelay: `${index * 50}ms` }}>
@@ -376,8 +376,8 @@ try {
 setLoading(true);
 
 const [questionsPromise, novelsPromise] = await Promise.allSettled([
-supabase.from('questions').select('_').order('created_at', { ascending: false }).limit(8),
-supabase.from('novels').select('_').eq('is_public', true).order('created_at', { ascending: false }).limit(6)
+supabase.from('questions').select('').order('created_at', { ascending: false }).limit(8),
+supabase.from('novels').select('').eq('is_public', true).order('created_at', { ascending: false }).limit(6)
 ]);
 
 if (controller.signal.aborted) return;
@@ -395,7 +395,7 @@ const s = typeof q.stats === 'string' ? JSON.parse(q.stats) : (q.stats || {});
 return {
 ...q,
 realName: p?.username || "佚名侠客",
-realAvatar: AVATAR_OPTIONS.find(a => a.id === p?.avatar_id)?.url || `https://api.dicebear.com/7.x/avataaars/svg?seed=${q.user_id}&size=64`,
+realAvatar: AVATAR_OPTIONS.find(a => a.id === p?.avatar_id)?.url || https://api.dicebear.com/7.x/avataaars/svg?seed=${q.user_id}&size=64,
 realExp: p?.exp || 0,
 likes: s.likes || 0, views: s.views || 0, comments: s.comments || 0
 };
@@ -511,7 +511,7 @@ return (
              </div>
 
 {sortedQuestions.length > 0 && (
-                <div className="mt-4 md:mt-6 text-center">
+               <div className="mt-4 md:mt-6 text-center">
                   <Link 
                     to="/questions" 
                     className="inline-flex w-full md:w-auto justify-center items-center gap-2 px-6 py-3 bg-white text-stone-700 rounded-xl font-bold shadow-sm hover:shadow-md transition-all text-sm"
@@ -544,8 +544,8 @@ return (
           </div>
         </div>
 
-{/* 底部 CTA（这里增加闲鱼二维码超链接） */}
-        <div className="mt-8 md:mt-12 text-center pb-8 flex flex-col items-center gap-4">
+{/* 底部 CTA */}
+        <div className="mt-8 md:mt-12 text-center pb-8">
             <Link 
               to="/ask-question" 
               className="block md:inline-flex w-full md:w-auto items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-2xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
@@ -553,16 +553,6 @@ return (
               <Zap size={20} />
               <span className="text-lg">立即加入讨论</span>
             </Link>
-
-            {/* 闲鱼二维码超链接 */}
-            <a
-              href="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-orange-500 hover:text-orange-600 underline hover:no-underline transition-colors text-sm font-bold"
-            >
-              查看网站二维码
-            </a>
         </div>
       </div>
     </div>
