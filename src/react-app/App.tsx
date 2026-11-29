@@ -151,7 +151,7 @@ function AppContent() {
 
             <Link to="/write/novel" className="flex items-center gap-1.5 px-3 py-2 bg-gray-900 text-white rounded-xl hover:bg-black transition-all active:scale-95 shadow-lg shadow-gray-200">
               <PenTool className="h-4 w-4" />
-              <span className="hidden sm:inline text-xs font-black uppercase">写求购</span>
+              <span className="hidden sm:inline text-xs font-black uppercase">发求购</span>
             </Link>
             
             <Link to="/ask-question" className="flex items-center gap-1.5 px-3 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all active:scale-95 shadow-lg shadow-blue-100">
