@@ -432,7 +432,7 @@ function QuestionsPage() {
             className="group flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
           >
             <Zap size={18} className="group-hover:rotate-12 transition-transform" />
-            我要提问
+            我要发闲置
           </Link>
         </div>
 
@@ -530,7 +530,7 @@ function QuestionsPage() {
                 className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
               >
                 <Zap size={18} />
-                我要提问
+                我要发闲置
               </Link>
             </div>
           )}
@@ -557,7 +557,7 @@ function QuestionsPage() {
                 className="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
               >
                 <Zap size={18} />
-                立即提问
+                立即发布
               </Link>
             </div>
           </div>
