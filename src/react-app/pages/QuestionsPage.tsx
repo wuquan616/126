@@ -420,7 +420,7 @@ function QuestionsPage() {
             </div>
             <div>
               <h1 className="text-3xl font-black bg-gradient-to-r from-red-700 to-orange-700 bg-clip-text text-transparent">
-                科学问答
+                淘一淘喜欢的
               </h1>
               <p className="text-sm text-stone-500">轻松拿下，包的包的</p>
             </div>
