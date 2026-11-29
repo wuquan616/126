@@ -14,7 +14,7 @@ export default function Footer() {
               <div className="h-8 w-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">科</span>
               </div>
-              <span className="text-xl font-bold text-gray-900">科学学习圈</span>
+              <span className="text-xl font-bold text-gray-900">杭州闲置圈</span>
             </div>
             <p className="text-gray-600 text-sm">科学学习社区，融合Ai智能。</p>
           </div>
@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
         
         <div className="mt-8 pt-8 border-t border-gray-200 text-center text-gray-600 text-sm">
-          <p className="mb-2">© {currentYear} 科学学习圈. 保留所有权利.</p>
+          <p className="mb-2">© {currentYear} 杭州闲置圈. 保留所有权利.</p>
           <p className="flex items-center justify-center">
             <span className="flex items-center mr-2">
               用 <Heart className="h-3 w-3 mx-1 text-red-500" /> 和 <Coffee className="h-3 w-3 mx-1 text-amber-600" /> 创造
