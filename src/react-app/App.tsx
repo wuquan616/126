@@ -118,12 +118,12 @@ function AppContent() {
         <div className="max-w-7xl mx-auto px-4 flex justify-between h-16 items-center">
           <div className="flex items-center gap-8">
             <Link to="/" className="text-2xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">
-               杭州闲置圈
+              科学学习圈
             </Link>
             
             <div className="hidden md:flex space-x-6">
               <Link to="/" className="hover:text-blue-600 font-bold transition-colors">首页</Link>
-              <Link to="/novels" className="hover:text-blue-600 font-bold transition-colors">学霸说</Link>
+              <Link to="/novels" className="hover:text-blue-600 font-bold transition-colors">经验说</Link>
               <Link to="/videos" className="hover:text-blue-600 font-bold transition-colors">短视频</Link>
               <Link to="/questions" className="hover:text-blue-600 font-bold transition-colors">AI问答</Link>
             </div>
