@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useCallback, useRef, memo } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Heart, Eye, Loader2, Flame, TrendingUp, 
-  ChevronRight, Sword, BookOpen, MessageSquare, 
-  Crown, Zap, Award, Book, Star
+import {
+Heart, Eye, Loader2, Flame, TrendingUp,
+ChevronRight, Sword, BookOpen, MessageSquare,
+Crown, Zap, Award, Book, Star
 } from 'lucide-react';
 import { supabase } from '../../supabaseClient';
 import { AVATAR_OPTIONS } from '../../constants/avatars';
@@ -64,33 +64,33 @@ RankItemSkeleton.displayName = 'RankItemSkeleton';
 
 // 问题卡片组件
 const QuestionCard = memo(({ question, index }) => {
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const [isVisible, setIsVisible] = useState(false);
-  const ref = useRef(null);
-  
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.1, rootMargin: '50px' }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, []);
+const [imageLoaded, setImageLoaded] = useState(false);
+const [isVisible, setIsVisible] = useState(false);
+const ref = useRef(null);
 
-  return (
+useEffect(() => {
+const observer = new IntersectionObserver(
+([entry]) => {
+if (entry.isIntersecting) {
+setIsVisible(true);
+observer.disconnect();
+}
+},
+{ threshold: 0.1, rootMargin: '50px' }
+);
+if (ref.current) observer.observe(ref.current);
+return () => observer.disconnect();
+}, []);
+
+return (
     <div 
       ref={ref}
       className="relative group overflow-hidden"
       style={{ animationDelay: `${index * 100}ms` }}
     >
       <div className="absolute inset-0 bg-gradient-to-br from-red-50/20 to-orange-50/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-      
-      {index < 3 && (
+
+{index < 3 && (
         <div className="absolute -top-2 -left-2 z-10">
           <div className={`relative flex items-center justify-center w-8 h-8 md:w-10 md:h-10 rounded-full shadow-lg ${
             index === 0 ? 'bg-gradient-to-br from-yellow-400 to-amber-600' :
@@ -104,7 +104,7 @@ const QuestionCard = memo(({ question, index }) => {
           </div>
         </div>
       )}
-      
+
       <Link 
         to={`/question/${question.id}`} 
         className="relative block bg-white/90 backdrop-blur-sm p-4 md:p-6 rounded-2xl border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 group"
@@ -141,11 +141,11 @@ const QuestionCard = memo(({ question, index }) => {
             </div>
           </div>
         </div>
-        
+
         <h4 className="font-bold text-base md:text-xl mb-3 md:mb-4 line-clamp-2 bg-gradient-to-r from-stone-900 to-stone-700 bg-clip-text text-transparent group-hover:from-red-700 group-hover:to-orange-700 transition-all duration-300">
           {question.title}
         </h4>
-        
+
         <div className="flex items-center justify-between pt-3 md:pt-4 border-t border-stone-100">
           <div className="flex items-center gap-3 md:gap-4">
             <div className="flex items-center gap-1.5 group/stat">
@@ -154,24 +154,24 @@ const QuestionCard = memo(({ question, index }) => {
               </div>
               <span className="text-xs md:text-sm font-black text-stone-700">{question.likes}</span>
             </div>
-            
+
             <div className="flex items-center gap-1.5 group/stat">
               <div className="p-1 md:p-1.5 rounded-lg bg-blue-50 group-hover/stat:bg-blue-100 transition-colors">
                 <Eye size={12} className="text-blue-500 group-hover/stat:scale-110 transition-transform" />
               </div>
               <span className="text-xs md:text-sm font-black text-stone-700">{question.views}</span>
             </div>
-            
-            {question.comments > 0 && (
-              <div className="flex items-center gap-1.5 group/stat">
-                <div className="p-1 md:p-1.5 rounded-lg bg-emerald-50 group-hover/stat:bg-emerald-100 transition-colors">
-                  <MessageSquare size={12} className="text-emerald-500 group-hover/stat:scale-110 transition-transform" />
+
+{question.comments > 0 && (
+                <div className="flex items-center gap-1.5 group/stat">
+                  <div className="p-1 md:p-1.5 rounded-lg bg-emerald-50 group-hover/stat:bg-emerald-100 transition-colors">
+                    <MessageSquare size={12} className="text-emerald-500 group-hover/stat:scale-110 transition-transform" />
+                  </div>
+                  <span className="text-xs md:text-sm font-black text-stone-700">{question.comments}</span>
                 </div>
-                <span className="text-xs md:text-sm font-black text-stone-700">{question.comments}</span>
-              </div>
             )}
           </div>
-          
+
           <div className="flex items-center gap-1 text-[10px] md:text-xs font-bold text-stone-400 group-hover:text-red-500 transition-colors">
             查看详情
             <ChevronRight size={12} className="group-hover:translate-x-1 transition-transform" />
@@ -185,16 +185,16 @@ QuestionCard.displayName = 'QuestionCard';
 
 // 感悟卡片组件
 const NovelCard = memo(({ novel, index }) => {
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const stats = novel.stats || {};
-  const profile = novel.real_profile || {};
-  const userAvatar = AVATAR_OPTIONS.find(a => a.id === profile.avatar_id)?.url || 
-                   `https://api.dicebear.com/7.x/avataaars/svg?seed=${novel.user_id}&size=64`;
+const [imageLoaded, setImageLoaded] = useState(false);
+const stats = novel.stats || {};
+const profile = novel.real_profile || {};
+const userAvatar = AVATAR_OPTIONS.find(a => a.id === profile.avatar_id)?.url ||
+`https://api.dicebear.com/7.x/avataaars/svg?seed=${novel.user_id}&size=64`;
 
-  return (
+return (
     <div className="relative group overflow-hidden animate-fade-in-up" style={{ animationDelay: `${index * 50}ms` }}>
       <div className="absolute inset-0 bg-gradient-to-br from-amber-50/20 to-yellow-50/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-      
+
       <Link 
         to={`/novel/${novel.id}`}
         className="relative block bg-white/90 backdrop-blur-sm p-3 md:p-4 rounded-xl border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1"
@@ -235,7 +235,7 @@ const NovelCard = memo(({ novel, index }) => {
               </div>
             )}
           </div>
-          
+
           <div className="flex-1 min-w-0 flex flex-col justify-between">
             <div>
               <h4 className="font-bold text-sm md:text-base mb-1 md:mb-2 line-clamp-1 text-stone-900 group-hover:text-amber-700 transition-colors">
@@ -245,7 +245,7 @@ const NovelCard = memo(({ novel, index }) => {
                 {profile.bio || "这位大侠很懒，没有写下任何签名..."}
               </p>
             </div>
-            
+
             <div className="flex items-center justify-between pt-2 border-t border-stone-100">
               <div className="flex items-center gap-2">
                 <div className="relative">
@@ -269,7 +269,7 @@ const NovelCard = memo(({ novel, index }) => {
                   </div>
                 </div>
               </div>
-              
+
               <div className="flex items-center gap-1">
                 <Heart size={10} className="text-rose-500" />
                 <span className="text-[10px] md:text-xs font-bold text-stone-700">{stats.likes || 0}</span>
@@ -285,16 +285,16 @@ NovelCard.displayName = 'NovelCard';
 
 // ！！！优化后的风云榜单项（RankItem）！！！
 const RankItem = memo(({ question, index }) => {
-  const rankColors = [
-    'from-yellow-400 via-amber-500 to-orange-600',
-    'from-gray-300 via-gray-400 to-gray-500',
-    'from-amber-700 via-orange-800 to-amber-900',
-    'from-blue-500 to-indigo-600',
-    'from-stone-500 to-stone-600'
-  ];
-  const bgGradient = index < 5 ? rankColors[index] : rankColors[4];
+const rankColors = [
+'from-yellow-400 via-amber-500 to-orange-600',
+'from-gray-300 via-gray-400 to-gray-500',
+'from-amber-700 via-orange-800 to-amber-900',
+'from-blue-500 to-indigo-600',
+'from-stone-500 to-stone-600'
+];
+const bgGradient = index < 5 ? rankColors[index] : rankColors[4];
 
-  return (
+return (
     <div className="relative group">
       <Link 
         to={`/question/${question.id}`} 
@@ -313,14 +313,14 @@ const RankItem = memo(({ question, index }) => {
             </div>
            )}
         </div>
-        
-        {/* 右侧：信息 */}
+
+{/* 右侧：信息 */}
         <div className="flex-1 min-w-0 flex flex-col justify-between py-0.5">
           <div>
             <h4 className="font-bold text-stone-900 line-clamp-2 text-sm leading-tight group-hover:text-red-700 transition-colors mb-1.5">
               {question.title}
             </h4>
-            
+
             <div className="flex items-center gap-1.5 mb-1">
               <div className="w-4 h-4 rounded-full bg-gradient-to-br from-stone-300 to-stone-400 overflow-hidden">
                 <img 
@@ -362,80 +362,80 @@ const RankItem = memo(({ question, index }) => {
 RankItem.displayName = 'RankItem';
 
 function HomePage() {
-  const [popularQuestions, setPopularQuestions] = useState([]);
-  const [popularNovels, setPopularNovels] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const abortControllerRef = useRef(null);
+const [popularQuestions, setPopularQuestions] = useState([]);
+const [popularNovels, setPopularNovels] = useState([]);
+const [loading, setLoading] = useState(true);
+const abortControllerRef = useRef(null);
 
-  const fetchHomeData = useCallback(async () => {
-    if (abortControllerRef.current) abortControllerRef.current.abort();
-    const controller = new AbortController();
-    abortControllerRef.current = controller;
-    
-    try {
-      setLoading(true);
-      
-      const [questionsPromise, novelsPromise] = await Promise.allSettled([
-        supabase.from('questions').select('*').order('created_at', { ascending: false }).limit(8),
-        supabase.from('novels').select('*').eq('is_public', true).order('created_at', { ascending: false }).limit(6)
-      ]);
+const fetchHomeData = useCallback(async () => {
+if (abortControllerRef.current) abortControllerRef.current.abort();
+const controller = new AbortController();
+abortControllerRef.current = controller;
 
-      if (controller.signal.aborted) return;
+try {
+setLoading(true);
 
-      if (questionsPromise.status === 'fulfilled' && !questionsPromise.value.error) {
-        const qData = questionsPromise.value.data;
-        const userIds = Array.from(new Set(qData?.map(q => q.user_id) || [])).filter(id => id && id.length > 20);
-        
-        const { data: pData, error: pError } = await supabase.from('profiles').select('id, username, avatar_id, exp').in('id', userIds);
-        
-        if (!pError && pData) {
-          const questions = qData?.map(q => {
-            const p = pData?.find(profile => profile.id === q.user_id);
-            const s = typeof q.stats === 'string' ? JSON.parse(q.stats) : (q.stats || {});
-            return {
-              ...q,
-              realName: p?.username || "佚名侠客",
-              realAvatar: AVATAR_OPTIONS.find(a => a.id === p?.avatar_id)?.url || `https://api.dicebear.com/7.x/avataaars/svg?seed=${q.user_id}&size=64`,
-              realExp: p?.exp || 0,
-              likes: s.likes || 0, views: s.views || 0, comments: s.comments || 0
-            };
-          }) || [];
-          setPopularQuestions(questions);
-        }
-      }
+const [questionsPromise, novelsPromise] = await Promise.allSettled([
+supabase.from('questions').select('_').order('created_at', { ascending: false }).limit(8),
+supabase.from('novels').select('_').eq('is_public', true).order('created_at', { ascending: false }).limit(6)
+]);
 
-      if (novelsPromise.status === 'fulfilled' && !novelsPromise.value.error) {
-        const nData = novelsPromise.value.data;
-        if (nData && nData.length > 0) {
-          const novelUserIds = nData.map(n => n.user_id).filter(Boolean);
-          const { data: novelProfiles, error: novelProfileError } = await supabase.from('profiles').select('id, username, avatar_id, exp, bio').in('id', novelUserIds);
-          
-          if (!novelProfileError && novelProfiles) {
-            const novels = nData.map(novel => ({
-              ...novel, real_profile: novelProfiles.find(p => p.id === novel.user_id) || null
-            }));
-            setPopularNovels(novels);
-          }
-        }
-      }
-    } catch (err) {
-      if (err.name !== 'AbortError') console.error('首页加载失败:', err);
-    } finally {
-      if (!controller.signal.aborted) setLoading(false);
-    }
-  }, []);
+if (controller.signal.aborted) return;
 
-  useEffect(() => {
-    fetchHomeData();
-    return () => { if (abortControllerRef.current) abortControllerRef.current.abort(); };
-  }, [fetchHomeData]);
+if (questionsPromise.status === 'fulfilled' && !questionsPromise.value.error) {
+const qData = questionsPromise.value.data;
+const userIds = Array.from(new Set(qData?.map(q => q.user_id) || [])).filter(id => id && id.length > 20);
 
-  const sortedQuestions = React.useMemo(() => {
-    return [...popularQuestions].sort((a, b) => b.likes - a.likes);
-  }, [popularQuestions]);
+const { data: pData, error: pError } = await supabase.from('profiles').select('id, username, avatar_id, exp').in('id', userIds);
 
-  if (loading && popularQuestions.length === 0 && popularNovels.length === 0) {
-    return (
+if (!pError && pData) {
+const questions = qData?.map(q => {
+const p = pData?.find(profile => profile.id === q.user_id);
+const s = typeof q.stats === 'string' ? JSON.parse(q.stats) : (q.stats || {});
+return {
+...q,
+realName: p?.username || "佚名侠客",
+realAvatar: AVATAR_OPTIONS.find(a => a.id === p?.avatar_id)?.url || `https://api.dicebear.com/7.x/avataaars/svg?seed=${q.user_id}&size=64`,
+realExp: p?.exp || 0,
+likes: s.likes || 0, views: s.views || 0, comments: s.comments || 0
+};
+}) || [];
+setPopularQuestions(questions);
+}
+}
+
+if (novelsPromise.status === 'fulfilled' && !novelsPromise.value.error) {
+const nData = novelsPromise.value.data;
+if (nData && nData.length > 0) {
+const novelUserIds = nData.map(n => n.user_id).filter(Boolean);
+const { data: novelProfiles, error: novelProfileError } = await supabase.from('profiles').select('id, username, avatar_id, exp, bio').in('id', novelUserIds);
+
+if (!novelProfileError && novelProfiles) {
+const novels = nData.map(novel => ({
+...novel, real_profile: novelProfiles.find(p => p.id === novel.user_id) || null
+}));
+setPopularNovels(novels);
+}
+}
+}
+} catch (err) {
+if (err.name !== 'AbortError') console.error('首页加载失败:', err);
+} finally {
+if (!controller.signal.aborted) setLoading(false);
+}
+}, []);
+
+useEffect(() => {
+fetchHomeData();
+return () => { if (abortControllerRef.current) abortControllerRef.current.abort(); };
+}, [fetchHomeData]);
+
+const sortedQuestions = React.useMemo(() => {
+return [...popularQuestions].sort((a, b) => b.likes - a.likes);
+}, [popularQuestions]);
+
+if (loading && popularQuestions.length === 0 && popularNovels.length === 0) {
+return (
       <div className="min-h-screen bg-gradient-to-br from-red-50/30 via-orange-50/20 to-amber-50/10">
         <div className="relative max-w-7xl mx-auto px-4 py-12">
           <div className="mb-12 text-center">
@@ -449,13 +449,13 @@ function HomePage() {
     );
   }
 
-  return (
+return (
     <div className="min-h-screen bg-gradient-to-br from-red-50/30 via-orange-50/20 to-amber-50/10 pb-20">
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-red-200/10 rounded-full blur-3xl animate-pulse" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-200/10 rounded-full blur-3xl animate-pulse" />
       </div>
-      
+
       <div className="relative z-10 max-w-7xl mx-auto px-3 md:px-4 py-6 md:py-12 font-['PingFang_SC']">
         {/* 英雄区域 */}
         <div className="mb-8 md:mb-12 text-center">
@@ -469,7 +469,7 @@ function HomePage() {
           </p>
         </div>
 
-        {/* 1. 热门问答 */}
+{/* 1. 热门问答 */}
         <div className="mb-8 md:mb-12">
           <div className="flex justify-between items-center mb-4 md:mb-6 px-1">
             <div className="flex items-center gap-2 md:gap-3">
@@ -493,7 +493,7 @@ function HomePage() {
           </div>
         </div>
 
-        {/* 2. 风云榜单 - 手机端优化为 Grid */}
+{/* 2. 风云榜单 - 手机端优化为 Grid */}
         <div className="mb-8 md:mb-12">
            <div className="flex items-center gap-2 md:gap-3 mb-4 md:mb-6 px-1">
             <div className="p-2 md:p-3 rounded-xl bg-gradient-to-br from-amber-500 to-yellow-500 shadow-lg">
@@ -502,16 +502,16 @@ function HomePage() {
             <h2 className="text-lg md:text-2xl font-black text-stone-800">风云榜单</h2>
           </div>
 
-          {/* 榜单容器 */}
+{/* 榜单容器 */}
           <div className="bg-white/40 backdrop-blur-xl rounded-2xl md:rounded-3xl p-4 md:p-8 border border-white/50 shadow-xl">
              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
                 {sortedQuestions.slice(0, 6).map((q, i) => (
                   <RankItem key={q.id} question={q} index={i} />
                 ))}
              </div>
-             
-             {sortedQuestions.length > 0 && (
-               <div className="mt-4 md:mt-6 text-center">
+
+{sortedQuestions.length > 0 && (
+                <div className="mt-4 md:mt-6 text-center">
                   <Link 
                     to="/questions" 
                     className="inline-flex w-full md:w-auto justify-center items-center gap-2 px-6 py-3 bg-white text-stone-700 rounded-xl font-bold shadow-sm hover:shadow-md transition-all text-sm"
@@ -523,7 +523,7 @@ function HomePage() {
           </div>
         </div>
 
-        {/* 3. 求购区 */}
+{/* 3. 求购区 */}
         <div className="mb-8 md:mb-12">
           <div className="flex justify-between items-center mb-4 md:mb-6 px-1">
              <div className="flex items-center gap-2 md:gap-3">
@@ -536,16 +536,16 @@ function HomePage() {
               全部 <ChevronRight size={14} />
             </Link>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
              {popularNovels.slice(0, 6).map((n, i) => (
                <NovelCard key={n.id} novel={n} index={i} />
              ))}
           </div>
         </div>
-        
-        {/* 底部 CTA */}
-        <div className="mt-8 md:mt-12 text-center pb-8">
+
+{/* 底部 CTA（这里增加闲鱼二维码超链接） */}
+        <div className="mt-8 md:mt-12 text-center pb-8 flex flex-col items-center gap-4">
             <Link 
               to="/ask-question" 
               className="block md:inline-flex w-full md:w-auto items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-2xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
@@ -553,6 +553,16 @@ function HomePage() {
               <Zap size={20} />
               <span className="text-lg">立即加入讨论</span>
             </Link>
+
+            {/* 闲鱼二维码超链接 */}
+            <a
+              href="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-500 hover:text-orange-600 underline hover:no-underline transition-colors text-sm font-bold"
+            >
+              查看闲鱼二维码
+            </a>
         </div>
       </div>
     </div>
