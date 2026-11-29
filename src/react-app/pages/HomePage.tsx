@@ -561,7 +561,7 @@ return (
               rel="noopener noreferrer"
               className="text-orange-500 hover:text-orange-600 underline hover:no-underline transition-colors text-sm font-bold"
             >
-              查看闲鱼二维码
+              查看网站二维码
             </a>
         </div>
       </div>
