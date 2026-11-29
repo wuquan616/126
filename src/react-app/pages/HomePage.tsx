@@ -545,18 +545,25 @@ function HomePage() {
         </div>
         
         {/* 底部 CTA */}
-        <div className="mt-8 md:mt-12 text-center pb-8">
-            <Link 
-              to="/ask-question" 
-              className="block md:inline-flex w-full md:w-auto items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-2xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
-            >
-              <Zap size={20} />
-              <span className="text-lg">立即加入讨论</span>
-            </Link>
-        </div>
-      </div>
-    </div>
-  );
-}
+<div className="mt-8 md:mt-12 text-center pb-8">
+    <Link
+      to="/ask-question"
+      className="block md:inline-flex w-full md:w-auto items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-red-600 to-orange-600 text-white rounded-2xl font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+    >
+      <Zap size={20} />
+      <span className="text-lg">立即加入讨论</span>
+    </Link>
+</div>
 
-export default memo(HomePage);
+{/* 闲鱼二维码区块 */}
+<div className="mt-10 md:mt-14 flex justify-center pb-10">
+  <div className="bg-white/80 backdrop-blur-sm p-4 rounded-2xl border border-white/40 shadow-lg text-center">
+    <p className="text-sm font-bold text-stone-700 mb-3">扫码进入杭州闲置圈闲鱼</p>
+    <img
+      src="/xianyu-qr.png"
+      alt="闲鱼二维码"
+      className="w-48 h-48 md:w-56 md:h-56 rounded-xl"
+    />
+    <p className="text-xs text-stone-400 mt-2 text-stone-500">闲鱼APP扫码打开</p>
+  </div>
+</div>
