@@ -108,7 +108,7 @@ export default function VideosPage() {
                     </div>
                   </div>
                   
-                  {/* 小标签： 杭州闲置圈/科学视频 */}
+                  {/* 小标签：杭州闲置圈/科学视频 */}
                   <span className="px-2 py-1 bg-gray-50 text-gray-400 text-[10px] font-bold rounded-lg border border-gray-100">
                     视频
                   </span>

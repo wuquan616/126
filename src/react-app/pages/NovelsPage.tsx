@@ -441,7 +441,7 @@ function NovelsPage() {
         console.log('请求被取消');
         return;
       }
-      console.error(' 杭州闲置圈加载失败:', err);
+      console.error('杭州闲置圈加载失败:', err);
     } finally {
       if (!controller.signal.aborted) {
         setLoading(false);
@@ -497,7 +497,7 @@ function NovelsPage() {
       <div className="min-h-screen bg-[#fcfaf7] flex flex-col items-center justify-center font-serif">
         <Sword className="text-red-700 mb-4 animate-bounce" size={48} />
         <span className="text-stone-400 tracking-[0.3em] font-bold animate-pulse">
-          正在翻开 杭州闲置圈藏经阁...
+          正在翻开杭州闲置圈藏经阁...
         </span>
       </div>
     );
@@ -508,7 +508,7 @@ function NovelsPage() {
       {/* Hero 头部 */}
       <div className="bg-[#1a1a1a] pt-16 pb-20 px-6 relative overflow-hidden text-center border-b-4 border-red-800">
         <h1 className="relative z-10 text-5xl sm:text-6xl font-black font-serif text-white tracking-[0.5em] italic">
-           杭州闲置圈
+          杭州闲置圈
         </h1>
         <p className="relative z-10 mt-4 text-red-600 font-bold tracking-[0.2em] uppercase text-sm">
           笔墨乾坤 · 刀光剑影

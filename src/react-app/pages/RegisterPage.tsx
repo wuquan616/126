@@ -37,7 +37,7 @@ export default function RegisterPage() {
   const termsPages = [
     `
       <h4 class="font-bold text-gray-900 mb-2">服务条款 - 第一页</h4>
-      <p class="mb-2">欢迎注册 杭州闲置圈平台（以下简称"本平台"）。在注册前，请您仔细阅读以下条款。</p>
+      <p class="mb-2">欢迎注册杭州闲置圈平台（以下简称"本平台"）。在注册前，请您仔细阅读以下条款。</p>
       <p class="mb-2">1. 您必须年满16周岁才能注册和使用本平台服务。</p>
       <p class="mb-2">2. 您承诺提供真实、准确的注册信息，并对您的账户安全负责。</p>
       <p>3. 您不得利用本平台从事任何违法违规活动，包括但不限于传播不良信息、侵犯他人权益等。</p>
@@ -54,7 +54,7 @@ export default function RegisterPage() {
       <p class="mb-2">8. 您可以随时注销账户，但注销后部分数据可能无法恢复，请谨慎操作。</p>
       <p class="mb-2">9. 本平台提供的服务可能包含第三方链接，对于第三方服务本平台不承担责任。</p>
       <p class="mb-2">10. 您理解并同意，本平台在维护、升级系统时可能会暂停部分服务，并会提前通知。</p>
-      <p>11. 本服务条款的最终解释权归 杭州闲置圈平台所有，如有疑问请联系客服。</p>
+      <p>11. 本服务条款的最终解释权归杭州闲置圈平台所有，如有疑问请联系客服。</p>
     `
   ];
 
@@ -390,7 +390,7 @@ export default function RegisterPage() {
         <div className="relative z-10">
           <div className="flex items-center space-x-2 mb-12">
             <BookOpen className="h-8 w-8" />
-            <span className="text-2xl font-black tracking-tighter"> 杭州闲置圈</span>
+            <span className="text-2xl font-black tracking-tighter">杭州闲置圈</span>
           </div>
           
           <h2 className="text-5xl font-black leading-tight mb-8">
@@ -416,7 +416,7 @@ export default function RegisterPage() {
         </div>
         
         <div className="relative z-10 mt-12 text-white/50 text-sm font-medium">
-          © 2025  杭州闲置圈 · 深度内容驱动成长
+          © 2025 杭州闲置圈 · 深度内容驱动成长
         </div>
 
         {/* 装饰性背景圆圈 */}
@@ -559,7 +559,7 @@ export default function RegisterPage() {
                   : "bg-blue-600 text-white hover:bg-blue-700 shadow-blue-100 active:scale-[0.98]"
               }`}
             >
-              {loading ? "正在开启科学之旅..." : <><UserPlus className="h-5 w-5 mr-2" /> 立即加入 杭州闲置圈</>}
+              {loading ? "正在开启科学之旅..." : <><UserPlus className="h-5 w-5 mr-2" /> 立即加入杭州闲置圈</>}
             </button>
           </form>
 

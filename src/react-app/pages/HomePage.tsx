@@ -461,7 +461,7 @@ function HomePage() {
         <div className="mb-8 md:mb-12 text-center">
           <div className="inline-flex items-center gap-2 md:gap-3 bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent mb-2 md:mb-4">
             <Sword className="w-6 h-6 md:w-8 md:h-8 text-red-500" />
-            <h1 className="text-3xl md:text-5xl font-black tracking-tight">科学学习圈</h1>
+            <h1 className="text-3xl md:text-5xl font-black tracking-tight">杭州闲置圈</h1>
             <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
@@ -523,14 +523,14 @@ function HomePage() {
           </div>
         </div>
 
-        {/* 3. 经验说 */}
+        {/* 3. 学霸说 */}
         <div className="mb-8 md:mb-12">
           <div className="flex justify-between items-center mb-4 md:mb-6 px-1">
              <div className="flex items-center gap-2 md:gap-3">
               <div className="p-2 md:p-3 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 shadow-lg">
                 <BookOpen className="w-4 h-4 md:w-6 md:h-6 text-white" />
               </div>
-              <h2 className="text-lg md:text-2xl font-black text-stone-800">经验说</h2>
+              <h2 className="text-lg md:text-2xl font-black text-stone-800">学霸说</h2>
             </div>
             <Link to="/novels" className="text-xs md:text-sm font-bold text-stone-500 flex items-center gap-1">
               全部 <ChevronRight size={14} />

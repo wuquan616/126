@@ -88,7 +88,7 @@ export default function NovelsPage() {
       {/* 头部 - 包含写感悟按钮 */}
       <div className="flex justify-between items-start mb-8">
         <div className="border-l-4 border-purple-600 pl-4">
-          <h1 className="text-3xl font-bold text-gray-900"> 杭州闲置圈</h1>
+          <h1 className="text-3xl font-bold text-gray-900">杭州闲置圈</h1>
           <p className="text-gray-600 mt-2">精彩故事，科学人生，从这里开始</p>
         </div>
         

@@ -10,7 +10,7 @@ export default function AboutUsPage() {
         <div className="inline-flex p-4 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl mb-6">
           <Users className="h-16 w-16 text-white" />
         </div>
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">关于 杭州闲置圈</h1>
+        <h1 className="text-4xl font-bold text-gray-900 mb-4">关于杭州闲置圈</h1>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
           公益科普，免费答疑，分享经验，提升全民科学素养与学习兴趣
         </p>
@@ -146,10 +146,10 @@ export default function AboutUsPage() {
         2025年，AI技术迎来突破性飞跃，而传统科学知识传播与答疑模式却仍停留在低效、有门槛的阶段——校内知识体系更新滞后，付费答疑的壁垒让大量求知者止步，科学学习的效率与公平性亟待改变。
       </p>
       <p className="text-gray-700 mb-4 leading-relaxed">
-        我们敏锐捕捉到这一核心矛盾：前沿AI技术本应成为知识普惠的利器，却未被充分应用于科学教育领域。为此，我们下定决心打造 杭州闲置圈，依托AI技术构建智能答疑系统，打破付费壁垒，填补校内知识空白，让高效、免费的科学答疑与知识分享成为常态。
+        我们敏锐捕捉到这一核心矛盾：前沿AI技术本应成为知识普惠的利器，却未被充分应用于科学教育领域。为此，我们下定决心打造杭州闲置圈，依托AI技术构建智能答疑系统，打破付费壁垒，填补校内知识空白，让高效、免费的科学答疑与知识分享成为常态。
       </p>
       <p className="text-gray-700 font-medium leading-relaxed">
-        以AI技术破局传统知识传播的困境，用公益底色保障科学学习的公平性——这就是 杭州闲置圈的初心：让前沿技术赋能每一个求知者，终结科学学习的低效与不公。
+        以AI技术破局传统知识传播的困境，用公益底色保障科学学习的公平性——这就是杭州闲置圈的初心：让前沿技术赋能每一个求知者，终结科学学习的低效与不公。
       </p>
     </div>
   </div>
@@ -187,7 +187,7 @@ export default function AboutUsPage() {
           to="/"
           className="inline-flex items-center px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl hover:shadow-md transition"
         >
-          免费探索 杭州闲置圈
+          免费探索杭州闲置圈
         </Link>
       </div>
     </div>
