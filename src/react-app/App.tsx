@@ -118,7 +118,7 @@ function AppContent() {
         <div className="max-w-7xl mx-auto px-4 flex justify-between h-16 items-center">
           <div className="flex items-center gap-8">
             <Link to="/" className="text-2xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">
-              科学学习圈
+               杭州闲置圈
             </Link>
             
             <div className="hidden md:flex space-x-6">
