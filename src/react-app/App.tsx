@@ -123,7 +123,7 @@ function AppContent() {
             
             <div className="hidden md:flex space-x-6">
               <Link to="/" className="hover:text-blue-600 font-bold transition-colors">首页</Link>
-              <Link to="/novels" className="hover:text-blue-600 font-bold transition-colors">经验说</Link>
+              <Link to="/novels" className="hover:text-blue-600 font-bold transition-colors">求购区</Link>
               <Link to="/videos" className="hover:text-blue-600 font-bold transition-colors">短视频</Link>
               <Link to="/questions" className="hover:text-blue-600 font-bold transition-colors">闲置发布/求购</Link>
             </div>
