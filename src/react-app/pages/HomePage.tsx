@@ -465,7 +465,7 @@ function HomePage() {
             <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
-            学霸的智慧聚集地，切磋武艺，交流心得
+            宝贝聚集地，总有你需要的
           </p>
         </div>
 
@@ -477,8 +477,8 @@ function HomePage() {
                 <Flame className="w-4 h-4 md:w-6 md:h-6 text-white" />
               </div>
               <div>
-                <h2 className="text-lg md:text-2xl font-black text-stone-800">热门问答</h2>
-                <p className="hidden md:block text-sm text-stone-500">最新最热的问题讨论</p>
+                <h2 className="text-lg md:text-2xl font-black text-stone-800">热门闲置</h2>
+                <p className="hidden md:block text-sm text-stone-500">最新闲置讨论</p>
               </div>
             </div>
             <Link to="/questions" className="text-xs md:text-sm font-bold text-stone-500 flex items-center gap-1">
@@ -523,14 +523,14 @@ function HomePage() {
           </div>
         </div>
 
-        {/* 3. 学霸说 */}
+        {/* 3. 求购区 */}
         <div className="mb-8 md:mb-12">
           <div className="flex justify-between items-center mb-4 md:mb-6 px-1">
              <div className="flex items-center gap-2 md:gap-3">
               <div className="p-2 md:p-3 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 shadow-lg">
                 <BookOpen className="w-4 h-4 md:w-6 md:h-6 text-white" />
               </div>
-              <h2 className="text-lg md:text-2xl font-black text-stone-800">学霸说</h2>
+              <h2 className="text-lg md:text-2xl font-black text-stone-800">求购区</h2>
             </div>
             <Link to="/novels" className="text-xs md:text-sm font-bold text-stone-500 flex items-center gap-1">
               全部 <ChevronRight size={14} />
