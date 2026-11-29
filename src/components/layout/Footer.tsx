@@ -34,26 +34,23 @@ export default function Footer() {
             </a>
           </div>
           
+          {/* 这里：二维码链接放到最前面，和其他链接同行 */}
           <div className="flex space-x-6">
+            <a 
+              href="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-blue-600 text-sm transition-colors"
+            >
+              网站二维码
+            </a>
             <a href="/privacy" className="text-gray-600 hover:text-blue-600 text-sm transition-colors">隐私政策</a>
             <a href="/terms" className="text-gray-600 hover:text-blue-600 text-sm transition-colors">服务条款</a>
             <a href="/about" className="text-gray-600 hover:text-blue-600 text-sm transition-colors">关于我们</a>
             <a href="/contact" className="text-gray-600 hover:text-blue-600 text-sm transition-colors">联系我们</a>
           </div>
         </div>
-
-        {/* 新增：闲鱼二维码超链接 */}
-        <div className="mt-6 text-center">
-          <a
-            href="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-orange-500 hover:text-orange-600 text-sm font-medium transition-colors"
-          >
-            查看网站二维码
-          </a>
-        </div>
-
+        
         <div className="mt-8 pt-8 border-t border-gray-200 text-center text-gray-600 text-sm">
           <p className="mb-2">© {currentYear} 杭州闲置圈. 保留所有权利.</p>
           <p className="flex items-center justify-center">
