@@ -125,7 +125,7 @@ function AppContent() {
               <Link to="/" className="hover:text-blue-600 font-bold transition-colors">首页</Link>
               <Link to="/novels" className="hover:text-blue-600 font-bold transition-colors">经验说</Link>
               <Link to="/videos" className="hover:text-blue-600 font-bold transition-colors">短视频</Link>
-              <Link to="/questions" className="hover:text-blue-600 font-bold transition-colors">AI问答</Link>
+              <Link to="/questions" className="hover:text-blue-600 font-bold transition-colors">闲置发布/求购</Link>
             </div>
 
             <form onSubmit={handleSearch} className="hidden lg:flex items-center">
