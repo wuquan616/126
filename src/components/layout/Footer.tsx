@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="mb-2 md:mb-0">
-            {/* ===== 图片超链接在这里 ===== */}
+            {/* https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42*/}
             <Link href="/" className="flex items-center space-x-2 mb-2">
               <div className="h-8 w-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-xl">闲</span>
