@@ -558,6 +558,7 @@ function HomePage() {
 {/* 闲鱼二维码区块 */}
 <div className="mt-10 md:mt-14 flex justify-center pb-10">
   <div className="bg-white/80 backdrop-blur-sm p-4 rounded-2xl border border-white/40 shadow-lg text-center">
+    <img width="540" height="540" alt="xianyu-qr" src="https://github.com/user-attachments/assets/291bce9c-4eaa-49e2-9a72-8214d56d8f42" style="max-width:100%;height:auto;display:block;margin:0 auto;">
     <p className="text-sm font-bold text-stone-700 mb-3">扫码进入杭州闲置圈闲鱼</p>
     <img
       src="/xianyu-qr.png"
