@@ -461,7 +461,7 @@ function HomePage() {
         <div className="mb-8 md:mb-12 text-center">
           <div className="inline-flex items-center gap-2 md:gap-3 bg-gradient-to-r from-red-600 to-orange-600 bg-clip-text text-transparent mb-2 md:mb-4">
             <Sword className="w-6 h-6 md:w-8 md:h-8 text-red-500" />
-            <h1 className="text-3xl md:text-5xl font-black tracking-tight">科学学习圈</h1>
+            <h1 className="text-3xl md:text-5xl font-black tracking-tight"> 杭州闲置圈</h1>
             <Book className="w-6 h-6 md:w-8 md:h-8 text-orange-500" />
           </div>
           <p className="text-sm md:text-lg text-stone-600 max-w-2xl mx-auto px-4">
